@@ -12,7 +12,16 @@
     "all_zero_opposite_directions": true,
     "game_version": "Celeste 1.4.0.0 (licensed Steam copy), Everest 6771, CelesteTAS 3.47.1",
     "upstream_standard": "https://github.com/VampireFlower/CelesteTAS @ a78f65e19025c57ed31089fdfc2025b38dc17524",
-    "upstream_min_dashes": "https://github.com/Cr33pyCat/celeste-dashless @ 957be797"
+    "upstream_min_dashes": "https://github.com/Cr33pyCat/celeste-dashless @ 957be797",
+    "hundred_percent_old_a78f65e": "1:08:41.718(242454)",
+    "hundred_percent_old_5d91730": "1:08:41.599(242447)",
+    "hundred_percent_new": "1:08:36.958(242174)",
+    "hundred_percent_novel_frames_saved": 273,
+    "hundred_percent_novel_seconds_saved": 4.641,
+    "hundred_percent_total_frames_saved_vs_a78f65e": 280,
+    "hundred_percent_total_seconds_saved_vs_a78f65e": 4.76,
+    "hundred_percent_collectibles_exact_match": true,
+    "hundred_percent_sha256": "34fe9ab3cec95544298ac9b963f33438b7bbcaad2e9b4248e57fa309004bbdad"
   },
   "runs": [
     {

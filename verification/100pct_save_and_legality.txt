@@ -1,0 +1,70 @@
+=== Save-file collectible parity (oracle/final2/save.celeste vs oracle/base/live_save.celeste) ===
+file time 242174 frames, berries 176 (listed 176), hearts 24, cassettes 8, completed sides 27
+same collectibles as the reference: True
+
+=== Legality audit (all 61 files played by 0 - 100%.tas) ===
+changed files: 0 - 100%.tas, 1SH0.tas, 2B.tas, 2S.tas, 2SHC.tas, 3SH.tas, 3SHC.tas, 4B.tas, 4SH0.tas, 4SHC.tas, 5B.tas, 5S.tas, 5SHC.tas, 6A.tas, 6B.tas, 6HC.tas, 7B.tas, 7HC.tas, 7S.tas, 7SHC.tas, 8AC.tas, 8B.tas, 8C.tas, 8S.tas, 9S.tas
+missing files: none
+files played by 0 - 100%.tas: 0 - 100%.tas, StartFullGameFile.tas, 0 - Prologue.tas, LoadANoCollects.tas, 1SH0.tas, LoadA.tas, 1SH1.tas, 1SHC.tas, LoadAFromB.tas, 2SHC.tas, 2HC.tas, 2A.tas, 2S.tas, 3SHC.tas, 3SH.tas, 3HC.tas, 3A.tas, 4SHC.tas, 4SH0.tas, 4HC.tas, 4A.tas, 4SH1.tas, 5SHC.tas, 5S.tas, 5HC.tas, 5A.tas, 6HC.tas, 6A.tas, 7SHC.tas, 7S.tas, 7HC.tas, 7A.tas, LoadCoreFromSummit.tas, 0 - EpilogueFast.tas, 8S.tas, 8AC.tas, 8A.tas, Load1B.tas, 1B.tas, LoadB.tas, 2B.tas, 3B.tas, 4B.tas, 5B.tas, 6B.tas, 7B.tas, 8B.tas, Load1C.tas, 1C.tas, LoadC.tas, 2C.tas, 3C.tas, 4C.tas, 5C.tas, 6C.tas, 7C.tas, 8C.tas, 9S.tas, 9.tas, LoadJournal.tas, 0 - Epilogue.tas
+0 - 100%.tas          61 input lines    993 frames written, opposite directions: 0, command lines changed: none
+1SH0.tas             880 input lines   6914 frames written, opposite directions: 0, command lines changed: none
+2B.tas               589 input lines   5137 frames written, opposite directions: 0, command lines changed: none
+2S.tas              1135 input lines   9499 frames written, opposite directions: 0, command lines changed: none
+2SHC.tas              44 input lines    790 frames written, opposite directions: 0, command lines changed: none
+3SH.tas             2487 input lines  17960 frames written, opposite directions: 0, command lines changed: none
+3SHC.tas             199 input lines   1896 frames written, opposite directions: 0, command lines changed: none
+4B.tas               987 input lines   7237 frames written, opposite directions: 0, command lines changed: none
+4SH0.tas            1928 input lines  12886 frames written, opposite directions: 0, command lines changed: none
+4SHC.tas             114 input lines    444 frames written, opposite directions: 0, command lines changed: none
+5B.tas               831 input lines   6492 frames written, opposite directions: 0, command lines changed: none
+5S.tas              2929 input lines  24295 frames written, opposite directions: 0, command lines changed: none
+5SHC.tas             147 input lines   1276 frames written, opposite directions: 0, command lines changed: none
+6A.tas              1739 input lines  17238 frames written, opposite directions: 0, command lines changed: ['-1 EndRepeat', '-1 Repeat,6']
+6B.tas              1501 input lines  12196 frames written, opposite directions: 0, command lines changed: none
+6HC.tas              378 input lines   3609 frames written, opposite directions: 0, command lines changed: ['+1 Repeat,5', '+2 EndRepeat', '+1 Repeat,6', '-1 Read,6A,6HC0,6HC1']
+7B.tas              2226 input lines  17634 frames written, opposite directions: 0, command lines changed: none
+7HC.tas              995 input lines   9251 frames written, opposite directions: 0, command lines changed: none
+7S.tas              3838 input lines  34005 frames written, opposite directions: 0, command lines changed: none
+7SHC.tas             966 input lines   7980 frames written, opposite directions: 0, command lines changed: none
+8AC.tas              150 input lines   1003 frames written, opposite directions: 0, command lines changed: none
+8B.tas               903 input lines   7819 frames written, opposite directions: 0, command lines changed: none
+8C.tas               189 input lines   1474 frames written, opposite directions: 0, command lines changed: none
+8S.tas              1357 input lines  10532 frames written, opposite directions: 0, command lines changed: none
+9S.tas              4286 input lines  34293 frames written, opposite directions: 0, command lines changed: none
+StartFullGameFile.tas     4 input lines     35 frames written, opposite directions: 0, command lines changed: none
+0 - Prologue.tas     137 input lines   1184 frames written, opposite directions: 0, command lines changed: none
+LoadANoCollects.tas    10 input lines    808 frames written, opposite directions: 0, command lines changed: none
+LoadA.tas             11 input lines    856 frames written, opposite directions: 0, command lines changed: none
+1SH1.tas              47 input lines    432 frames written, opposite directions: 0, command lines changed: none
+1SHC.tas             153 input lines   1441 frames written, opposite directions: 0, command lines changed: none
+LoadAFromB.tas        16 input lines    551 frames written, opposite directions: 0, command lines changed: none
+2HC.tas              157 input lines   2374 frames written, opposite directions: 0, command lines changed: none
+2A.tas               625 input lines   5629 frames written, opposite directions: 0, command lines changed: none
+3HC.tas              508 input lines   4392 frames written, opposite directions: 0, command lines changed: none
+3A.tas              1653 input lines  12342 frames written, opposite directions: 0, command lines changed: none
+4HC.tas              229 input lines   2193 frames written, opposite directions: 0, command lines changed: none
+4A.tas               874 input lines   6878 frames written, opposite directions: 0, command lines changed: none
+4SH1.tas              86 input lines    599 frames written, opposite directions: 0, command lines changed: none
+5HC.tas              420 input lines   3853 frames written, opposite directions: 0, command lines changed: none
+5A.tas               569 input lines   4642 frames written, opposite directions: 0, command lines changed: none
+7A.tas              2557 input lines  25599 frames written, opposite directions: 0, command lines changed: none
+LoadCoreFromSummit.tas    18 input lines    357 frames written, opposite directions: 0, command lines changed: none
+0 - EpilogueFast.tas    16 input lines    391 frames written, opposite directions: 0, command lines changed: none
+8A.tas               185 input lines   1667 frames written, opposite directions: 0, command lines changed: none
+Load1B.tas            15 input lines    489 frames written, opposite directions: 0, command lines changed: none
+1B.tas               668 input lines   4050 frames written, opposite directions: 0, command lines changed: none
+LoadB.tas             15 input lines    489 frames written, opposite directions: 0, command lines changed: none
+3B.tas               778 input lines   5681 frames written, opposite directions: 0, command lines changed: none
+Load1C.tas            18 input lines    676 frames written, opposite directions: 0, command lines changed: none
+1C.tas               187 input lines   1041 frames written, opposite directions: 0, command lines changed: none
+LoadC.tas             16 input lines    232 frames written, opposite directions: 0, command lines changed: none
+2C.tas               116 input lines   1366 frames written, opposite directions: 0, command lines changed: none
+3C.tas               119 input lines   1154 frames written, opposite directions: 0, command lines changed: none
+4C.tas               176 input lines   1638 frames written, opposite directions: 0, command lines changed: none
+5C.tas               136 input lines   1020 frames written, opposite directions: 0, command lines changed: none
+6C.tas               154 input lines   1458 frames written, opposite directions: 0, command lines changed: none
+7C.tas               198 input lines   2323 frames written, opposite directions: 0, command lines changed: none
+9.tas                173 input lines   2233 frames written, opposite directions: 0, command lines changed: none
+LoadJournal.tas       13 input lines   1106 frames written, opposite directions: 0, command lines changed: none
+0 - Epilogue.tas      11 input lines    346 frames written, opposite directions: 0, command lines changed: none
+problems: 0

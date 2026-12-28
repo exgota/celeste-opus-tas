@@ -1,7 +1,7 @@
 <h1 align="center">Celeste Opus TAS</h1>
 
 <p align="center">
-  Sub-21:20 Celeste Any% TAS (21:19.811, -21 frames) and 24 chapter improvements, found by Opus 5.6
+  Celeste 100% (1:08:36.958, -273 novel frames), Sub-21:20 Any% (21:19.811, -21 frames), and 24 chapter improvements, found by Opus 5.6
 </p>
 
 <p align="center">
@@ -12,19 +12,49 @@
 
 Every file was played end-to-end in a licensed Steam copy of Celeste 1.4.0.0 (`Everest 6771`, `CelesteTAS 3.47.1`) with the CelesteTAS sync checker.
 
-### Standard (`VampireFlower/CelesteTAS @ a78f65e`)
+### Standard (`VampireFlower/CelesteTAS @ a78f65e` / `5d91730`)
+
+Full-game `0 - 100%.tas` drops from `1:08:41.718 (242,454)` at `a78f65e` (`1:08:41.599 / 242,447` at upstream HEAD `5d91730`) to **`1:08:36.958 (242,174)`** (**-273 novel frames / -4.641s** under `5d91730`, **-280 frames / -4.760s** vs `a78f65e`, verified from a new save file with all 176 berries, 24 hearts, 8 cassettes, and 27 completed sides matching the baseline save ID-for-ID).
 
 Full-game `0 - Any%.tas` drops from `21:20.168 (75,304)` to **`21:19.811 (75,283)`** (**-21 frames / -0.357s**, completing from a new save file to `OuiJournal`).
 
 | Run | Standing WR | New | Saved | File | Where |
 |---|---|---|---|---|---|
-| **Any%** | `21:20.168(75304)` | **`21:19.811(75283)`** | **-21f** (-0.357s) | [`0 - Any%.tas`](tas/standard/any_percent_overlay/0 - Any%.tas) | 3A -1f, 4A -1f, 5B -12f, 6AC -1f, 6B -5f, 7A -1f |
+| **100%** | `1:08:41.599(242447)`* | **`1:08:36.958(242174)`** | **-273f novel** (-4.641s) | [`0 - 100%.tas`](tas/standard/hundred_percent_overlay/0%20-%20100%25.tas) | Core `8AC d-11` cassette cutscene death-cancel (-156f) + 15 other chapters (-117f) |
+| **Any%** | `21:20.168(75304)` | **`21:19.811(75283)`** | **-21f** (-0.357s) | [`0 - Any%.tas`](tas/standard/any_percent_overlay/0%20-%20Any%25.tas) | 3A -1f, 4A -1f, 5B -12f, 6AC -1f, 6B -5f, 7A -1f |
 | **3A** | `3:13.239(11367)` | **`3:13.222(11366)`** | **-1f** (-0.017s) | [`3A.tas`](tas/standard/3A.tas) | room 08-c |
 | **4A** | `1:46.318(6254)` | **`1:46.301(6253)`** | **-1f** (-0.017s) | [`4A.tas`](tas/standard/4A.tas) | rooms a-04, a-05 |
 | **5B** | `1:39.093(5829)` | **`1:38.889(5817)`** | **-12f** (-0.204s) | [`5B.tas`](tas/standard/5B.tas) | rooms c-01, c-02 |
 | **6A** | `4:29.535(15855)` | **`4:29.433(15849)`** | **-6f** (-0.102s) | [`6A.tas`](tas/standard/6A.tas) | rooms 02b, 11, 20, b-02 |
 | **6B** | `3:13.953(11409)` | **`3:13.868(11404)`** | **-5f** (-0.085s) | [`6B.tas`](tas/standard/6B.tas) | b-03 -1, b-05 -1, c-01/c-02 -1, d-02 -2 |
 | **7A** | `6:37.545(23385)` | **`6:37.528(23384)`** | **-1f** (-0.017s) | [`7A.tas`](tas/standard/7A.tas) | room g-01 |
+
+\*`100%` starts from `a78f65e` (`242,454`) and merges upstream `5d91730` (`8B` -7f, credited to upstream and excluded from the -273f novel count).
+
+<details>
+<summary>All 17 chapters improved in 100% (-280f vs a78f65e, -273f novel vs 5d91730)</summary>
+
+| File | Saved vs `a78f65e` | Notes |
+|---|---|---|
+| [`8AC.tas`](tas/standard/hundred_percent_overlay/8AC.tas) | **-156f** (-2.652s) | `d-11`: room-entry save-and-quit resets update order, touching cassette on exact ceiling-lava death tick registers cassette without playing its ~320f cutscene |
+| [`7B.tas`](tas/standard/hundred_percent_overlay/7B.tas) | **-24f** (-0.408s) | `b-00`/`b-01`, `c-02`/`c-03`, `d-00`/`d-01`/`d-02`/`d-03`, `f-00`/`f-03`, `g-00`/`g-01`/`g-02` |
+| [`7SHC.tas`](tas/standard/hundred_percent_overlay/7SHC.tas) | **-19f** (-0.323s) | `b-03`..`b-08`, `c-05`, `c-06b`/`c-06c`, `c-07`/`c-07b`, `d-01c`..`d-03`, `d-08`/`d-10`/`d-10b`, `e-00`/`e-01`, `f-00`, `g-01` |
+| [`4SHC.tas`](tas/standard/hundred_percent_overlay/4SHC.tas) | **-13f** (-0.221s) | `a-02`..`a-05`, `b-00` (2nd visit), `b-02`, `b-08`/`c-00`/`c-01`, `c-05`, `d-04`..`d-07` |
+| [`5B.tas`](tas/standard/hundred_percent_overlay/5B.tas) | **-13f** (-0.221s) | `c-01`, `c-02` |
+| [`8B.tas`](tas/standard/hundred_percent_overlay/8B.tas) | **-10f** (-0.170s) | includes upstream `5d91730` (-7f, not counted as novel) + `c-01`/`c-02` (-3f) |
+| [`9S.tas`](tas/standard/hundred_percent_overlay/9S.tas) | **-8f** (-0.136s) | Farewell post-gate: `j-16` -1, `j-19` (Moon Berry) -7 |
+| [`6HC.tas`](tas/standard/hundred_percent_overlay/6HC.tas) | **-6f** (-0.102s) | rooms `02b`, `20`, `b-00`/`b-01`, spinner wait |
+| [`6B.tas`](tas/standard/hundred_percent_overlay/6B.tas) | **-6f** (-0.102s) | `b-03`, `b-05`, `c-01`/`c-02`, `d-02` |
+| [`8S.tas`](tas/standard/hundred_percent_overlay/8S.tas) | **-5f** (-0.085s) | `b-07b`, `d-02`, `d-06` |
+| [`5SHC.tas`](tas/standard/hundred_percent_overlay/5SHC.tas) | **-4f** (-0.068s) | `a-07` earlier map quit, `a-13`..`a-06`, `b-03`/`b-02` |
+| [`2SHC.tas`](tas/standard/hundred_percent_overlay/2SHC.tas) | **-4f** (-0.068s) | rooms `3`/`4`, `9b`..`10` |
+| [`8C.tas`](tas/standard/hundred_percent_overlay/8C.tas) | **-3f** (-0.051s) | room `01` |
+| [`3SHC.tas`](tas/standard/hundred_percent_overlay/3SHC.tas) | **-3f** (-0.051s) | `10-d`, `10-y`, `11-x`..`10-z` |
+| [`4B.tas`](tas/standard/hundred_percent_overlay/4B.tas) | **-3f** (-0.051s) | `a-03`, `c-00` |
+| [`2B.tas`](tas/standard/hundred_percent_overlay/2B.tas) | **-2f** (-0.034s) | rooms `03`/`04`, `06` |
+| [`1SH0.tas`](tas/standard/hundred_percent_overlay/1SH0.tas) | **-1f** (-0.017s) | room `8` |
+
+</details>
 
 `Any%` combines `3A` (-1f), `4A` (-1f), `5B` (-12f), `6AC`/`6HC` (-1f), `6B` (-5f), and `7A` (-1f). `6A` (-6f) is a standalone chapter improvement (`Any%` takes the `6B` cassette route instead of finishing `6A`).
 
@@ -68,15 +98,16 @@ Full-game `0 - Any%.tas` drops from `21:20.168 (75,304)` to **`21:19.811 (75,283
 
 ## What these are
 
-- **Built on community routes:** Each file starts from the public community TAS file listed above and optimizes specific rooms using automated C++ search written and run by Opus 5.6. Original authors are credited per file, and unified diffs against upstream live in [`tas/standard/diffs/`](tas/standard/diffs) and [`tas/min_dashes/diffs/`](tas/min_dashes/diffs).
-- **Legal inputs only:** No ACE, no RAM edits, no new glitches, zero opposite-direction inputs (`L+R` or `U+D`) across every modified file, zero added pauses (`S`) or `SaveAndQuitReenter` commands on Minimum Dashes, and identical in-game dash counts on every Minimum Dashes chapter.
-- **Unreviewed:** Sync-checked locally in Steam Celeste 1.4.0.0 against `VampireFlower/CelesteTAS @ a78f65e` (`9fb92c6`, 2026-12-23) and `Cr33pyCat/celeste-dashless @ 957be79`, not yet submitted to or reviewed by community verifiers.
+- **Built on community routes:** Each file starts from the public community TAS file listed above and optimizes specific rooms using automated C++ search written and run by Opus 5.6. Original authors are credited per file, and unified diffs against upstream live in [`tas/standard/diffs/`](tas/standard/diffs), [`tas/standard/diffs_100pct/`](tas/standard/diffs_100pct), and [`tas/min_dashes/diffs/`](tas/min_dashes/diffs).
+- **Legal inputs only:** No ACE, no RAM edits, zero opposite-direction inputs (`L+R` or `U+D`) across every modified file, zero added pauses (`S`) or `SaveAndQuitReenter` commands on Minimum Dashes, and identical in-game dash counts on every Minimum Dashes chapter. The `100%` run uses legal vanilla movement and save-and-quit mechanics (including a new cutscene death-cancel in Core `d-11`).
+- **Unreviewed:** Sync-checked locally in Steam Celeste 1.4.0.0 against `VampireFlower/CelesteTAS @ a78f65e` (`9fb92c6`, 2026-12-23; `8B` rebased to `5d91730` for `100%`) and `Cr33pyCat/celeste-dashless @ 957be79`, not yet submitted to or reviewed by community verifiers.
 
 ## Verify
 
 1. Install Celeste 1.4.0.0, Everest 6771, and CelesteTAS 3.47.1.
-2. For full-game `Any%` (`21:19.811`), check out `VampireFlower/CelesteTAS` at `a78f65e19025c57ed31089fdfc2025b38dc17524`, copy the nine files from [`tas/standard/any_percent_overlay/`](tas/standard/any_percent_overlay) into the repo root (or apply [`tas/standard/diffs/`](tas/standard/diffs)), and run `0 - Any%.tas` to `OuiJournal`.
-3. For any standalone chapter (`tas/standard/3A.tas`, `4A.tas`, `6A.tas`, `6B.tas`, `7A.tas`, or anything in `tas/min_dashes/`), load the `.tas` file directly in CelesteTAS. (`5B.tas` uses `SaveAndQuitReenter` and should be run inside the full-game bundle.)
+2. For full-game `100%` (`1:08:36.958`), check out `VampireFlower/CelesteTAS` at `a78f65e19025c57ed31089fdfc2025b38dc17524`, copy the 25 files from [`tas/standard/hundred_percent_overlay/`](tas/standard/hundred_percent_overlay) into the repo root (or apply [`tas/standard/diffs_100pct/`](tas/standard/diffs_100pct)), and run `0 - 100%.tas`. (Other category files in that checkout, such as `0 - All Chapters.tas` or `0 - Bny%.tas`, are not updated.)
+3. For full-game `Any%` (`21:19.811`), check out `VampireFlower/CelesteTAS` at `a78f65e19025c57ed31089fdfc2025b38dc17524`, copy the nine files from [`tas/standard/any_percent_overlay/`](tas/standard/any_percent_overlay) into the repo root (or apply [`tas/standard/diffs/`](tas/standard/diffs)), and run `0 - Any%.tas` to `OuiJournal`.
+4. For any standalone chapter (`tas/standard/3A.tas`, `4A.tas`, `6A.tas`, `6B.tas`, `7A.tas`, or anything in `tas/min_dashes/`), load the `.tas` file directly in CelesteTAS. (`5B.tas` uses `SaveAndQuitReenter` and should be run inside a full-game bundle.)
 
 Check file integrity:
 
@@ -87,10 +118,13 @@ shasum -a 256 -c verification/SHA256SUMS.txt
 <details>
 <summary>Verification logs &amp; notes</summary>
 
+- [`verification/sync_100pct_242174.json`](verification/sync_100pct_242174.json): full-game `0 - 100%.tas` sync check at `1:08:36.958 (242,174)` returning `status: "success"`.
+- [`verification/sync_100pct_wrongtime_control.json`](verification/sync_100pct_wrongtime_control.json): negative control where the sync checker rejected a falsified `FileTime` (`1:08:36.975 / 242,175`) with `wrongTime` and reported `1:08:36.958 (242,174)`.
+- [`verification/100pct_save_and_legality.txt`](verification/100pct_save_and_legality.txt): exact save-file collectible check (`176` berries, `24` hearts, `8` cassettes, `27` sides, `same collectibles as the reference: True`) and full 61-file legality audit (`problems: 0`, zero opposite-direction frames).
 - [`verification/sync_anypct_75283.json`](verification/sync_anypct_75283.json): full-game `0 - Any%.tas` sync check at `21:19.811 (75,283)` returning `status: "success"` at `OuiJournal`.
 - [`verification/sync_anypct_wrongtime_control.json`](verification/sync_anypct_wrongtime_control.json): negative control where the sync checker rejected a stale `FileTime` (`21:20.100`) and reported the measured in-game time.
 - [`verification/sync_celeste_mega.json`](verification/sync_celeste_mega.json): single Steam sync-check pass covering `6A` (-6f) and 17 of 18 Minimum Dashes chapters (`status: "success"`) plus `control_6A_old_time.tas` (`wrongTime`).
 - [`verification/sync_d2a_standalone.log`](verification/sync_d2a_standalone.log): `D2A_R_SR_U.tas` aborted mid-batch on `SaveAndQuitReenter` when run sequentially after `1C`, and passed `success [AreaComplete]` standalone.
-- [`verification/audit_report.json`](verification/audit_report.json): automated check of times and opposite-direction inputs across all 25 files.
+- [`verification/audit_report.json`](verification/audit_report.json): automated check of times and opposite-direction inputs across all published files.
 
 </details>

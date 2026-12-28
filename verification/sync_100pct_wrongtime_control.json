@@ -1,0 +1,28 @@
+{
+ "host": "djlaptop",
+ "run": "C:\\Users\\spusp\\celeste_verify\\runs\\20261228_092021_70195",
+ "entries": [
+  {
+   "file": "/Volumes/T3/Research/Rattle-Audit/tas_next/celeste_100pct_hillclimb/oracle/neg_final2/n/0 - 100%.tas",
+   "status": "wrongTime",
+   "gameInfo": "Pos:   -683.027783228084, -16.000000000000\r\nSpeed: 0.000000000000, 0.000000000000\r\nVel:   0.000000000000, 0.000000000000\r\nStamina: 110.00 StDummy\r\nNoControl Cutscene\r\n[inside] Timer: 0:00.000(0)\n\nSID: 8 (8-Epilogue)",
+   "additionalInfo": {
+    "abort": null,
+    "crash": null,
+    "wrongTime": [
+     {
+      "filePath": "C:\\Users\\spusp\\celeste_verify\\runs\\20261228_092021_70195\\0\\0 - 100%.tas",
+      "fileLine": 1,
+      "oldTime": "1:08:36.975(242175)",
+      "newTime": "1:08:36.958(242174)"
+     }
+    ],
+    "assertFailed": null
+   },
+   "sha256": "76cbb4842a9f22bd83711cb779677890609fdf0dfc8625a9405a84f5182a6ac0"
+  }
+ ],
+ "finished": true,
+ "game_starts": 1,
+ "seconds": 191
+}
