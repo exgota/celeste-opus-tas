@@ -708,17 +708,15 @@ console load 7
 #lvl_d-00
   81
 #1500M
-   1,J
-  10,L,J
-   4,J
-  16,L,U,X
+  10,L,X
+   6,J
+  12,U,X
+   7,R
   15,U,C
-  12,R
-  16,R,X
+   7,R
+  18,R,X
   21,R,U,Z
-   1,K
-  12,R,J
-   1,K
+  15,R,J
   40
 
 #lvl_d-01
@@ -1051,14 +1049,15 @@ console load 7
    6,R
    5,R,K
   14,R,D,X
-   1,R,J
-  15,R,U,X
-  10,R,Z
-   3,R,J
-   8,J
-   5,U,X
-   5,R,J
-   5,J
+   2,R,J
+   5,R,U,X
+   9
+  11,X
+   5,R,J,G
+   2,R
+   2,Z
+   9,R,U
+   6,K
    5,R,Z
    1,R,J
    7,R
@@ -1478,7 +1477,6 @@ console load 7
   15,R,D,X
   18,R,D,C
 #Spinner Cycle
-   1
 #-------------
   58,R,X
    9,R,D,C
@@ -1702,24 +1700,24 @@ EndStunPause
    1,R,J
    4,R
    5,R,D,J
-   4,R
+   5,R
   15,R,D,X
    4,R
-   1,R,D
-   1,D
+   4,R,D
    1,R
-  18,R,U,X
-  15,R,C
+  31,R,U,X
+   5,Z
   15,R,Z
    1
-   1,R,J
-   6,R
-  14,U,X
-  13,R,J
-   3,R
-  15,R,X
-  10,R
-  14,R,Z
+   4,X
+   1,U
+  21,R,J
+   4,X
+   8,R,U
+  17,Z
+   1,J
+   5,R
+   1
    1,R,J
    5,R,D,X
   40
@@ -1975,26 +1973,30 @@ EndStunPause
   26,R,K
    1,R,J,G
    7,R,K,G
-   7,R
+   1
+   6,R
    5,R,D,C
    1,R,K
-   4,R
-  15,R,K
+   1,R
+   2
+   3,R,D,K
+   1,J
+  16,R,U,J,X
   14,U,C
-  10,K
-   6,L,K
-  14,L,V
+   5,L,K
+   1
+   2,L,K,G
+   6,L,J,G
    1,L,K
    4,L
    1,L,K
-  15,L,U,V
-   8,R,U,C
+   8,L,D,V
    1,K
-   1,R,J,G
    3,L
-   3
-   1,L
-  15,U,X
+  13,L,J
+  14,U,Z
+  11,U,J
+   5,K
    5,R,V
 
 #CP-23
@@ -2168,81 +2170,49 @@ EndStunPause
    1
    4,R,D
   26,R,U,Z
-   1,L,J,G
-   7,J
+   5,L,J,G
+   1,L,K,G
+   1,L,J
    1,K,G
    1,J,G
    1,L,J
    3,J
    2,L,J
-   1,K
-   2,J,G
-  24,R,J
-   9,R
-   3,R,D
-   1,R
-   4,R,D
-   1,D
-   4,X
-   1,R
-  10
-   8,R
-   4,Z
-   1,R,U
-  10
-   5,R
-   1
-   2,R
-   1,L
-   4,R,J
-   1,L,J
-   4,J,X
-   1,U,J
-   7,J
+   9,K,G
    1,R,K
-  19,L,K
-   1,K
-   4,K,Z
-   1,L,K
-  10,K
-   4,L,K
-   1,K
-   1,K,G
-   1,K
-   1,L
-   1,J
-   5,R,J
-   1,L,J
-   4,R,J
-   1,L,J
-   2,R
-   1,L
-   1,R
-   4,X
-   1,U
-  10
-   8,R
-   1
+   2,J,G
+  10,R,J
+   9,R
+   9,R,D
    3,R
-   4,Z
-   1,R,U
-  10
-   8,R
-   1,R,J,G
+   1,R,D
+  22,R,X
+  10,R,U,C
+   9,R
+
+#CP-16
+   4,R,J
+   1,R
+   5,L,J
+   3,J
+   8,L,K
+  17,L,U,X
+  26,L,U,C
+  19,R,J
+  14,U,X
+   9,R
+  26,R,U,C
    1,R,K,G
-   1,R,J,G
+   2,R,J,G
    1,R
    1
   25,R,D
+
+#CP-14
   13,R,Z
    1,R,J
    1,R
-   4,R,D,X
-
-#CP-16
-
-#CP-14
-   5,R,D,X
+   9,R,D,X
   14,R,J
    3,R
    1,R,K
@@ -2342,17 +2312,16 @@ EndStunPause
   13,U,X
   11,L,J
    6,L
-   1
+   2
    2,L
    2,L,J
    6,L
-   4
   15,U,X
   12,R
   22,R,X
   15,U,C
-   2,R
-  19,R,U,Z
+   6,R
+  17,R,U,Z
    2,R,J,G
    2,J
   10,K,G
@@ -2361,23 +2330,23 @@ EndStunPause
    2,R,J,G
    1,L,K
   14,R,K
-   1,J,G
-   3,R,J
-   6,J
-   1,R,J
-   1,L,J
-   1,R,J
+   6,J,G
+   1,K,G
+   3,R,K
+   6,K
+   1,R,K
+   1,L,K
+   1,J
   13,R,K,G
    3,R,J,G
-   2,J
-   5
+   1
    2,R
 
 #CP-11
   10,L,Z
-  14,L,J
+  12,L,J
    3,L
-   2,L,K
+   4,L,K
    6,L
   15,L,Z
   24,L,D
@@ -2385,11 +2354,11 @@ EndStunPause
    5,L,D
   15,L,X
   12,L
-  15,L,Z
+  16,L,Z
    8
    5,L,D
    7,L
-   5,L,D
+   4,L,D
    1,L
   15,L,U,Z
    7,R
@@ -2521,22 +2490,18 @@ EndStunPause
    1,K
   15,U,C
    2,R
-  19,K
+   1,K
+  18,L,K
   40
 
 #lvl_g-02
-   4,R
-   2
-   4,R
-   1
-   9,L,D,X
-   1,L,J
-   1,J
-  11,L,J
+  11
+   7,R,D,X
+  12,L,J
   14,L,U,X
   27,R,U
 AnalogMode,Precise
- 119,F,7.87543
+ 119,F,8.25
    1,F,0,0.69
   15,R
   14,R,X
@@ -2664,52 +2629,48 @@ AnalogMode,Ignore
   15,U,C
    3,R
    1,L,J
-   1,L,J,G
+   2,J
    3,L,J
-   1,L,U,J
-   2,L,D,J,G
-   2,D,J,G
-   2,L,D,J,G
-   4,L,D,J
-   1,L,D,J,G
-   1,D,J,G
-   2,J,G
-   2,L,J
-   1,L,U,J,Z
-   1,L,U,J
-  13,U
-  18,R,U,C
-  25,L
-  14,L,X
-   1,R,U,J
    1,J
+   4,L,J
+   3,J
    1,L,J
-   1
-   1,L
+   1,J
+   2,L,J
+   2,J
+  18,U,Z
+   1,R
+  15,R,U,C
+   3,R
+  21,L
+  15,L,X
+   5,L
   15,L,U,V
-   2,R
+   2,L
+   1,R
    1,R,J,G
-   2,R,K,G
-   3,L,K
-   3,K
+   1,R,K,G
+   2,L,K
+   1,K
+   1,L,K
+   1,K
+   2,L,K
+   1,K
    1,L,K
    1,J
-   1,K
-  25,R,K
-   2,K
-   1,R,K
+  27,R,J
    1,R
-   1,R,J,G
-   1,J
-  14,R,J
-  16,R,X
-   3
-   1,R
-   1
+   1,R,K,G
+  14,R,K
+  15,R,X
+   6,R
   18,U,C
-  15,L
-  16,U,X
-  17,U,C
+   9,L
+   1
+   5,L
+  17,U,X
+  15,U,C
+   1,L
   12,L,J,G
    2,K,G
    1,R,K
@@ -2796,4 +2757,4 @@ AnalogMode,Ignore
    1,S
    1,D,J
   18
-ChapterTime: 6:37.528(23384)
+ChapterTime: 6:37.222(23366)
